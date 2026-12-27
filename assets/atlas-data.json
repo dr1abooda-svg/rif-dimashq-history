@@ -10753,6 +10753,19 @@
       "coordinates": null,
       "district": "",
       "subdistrict": ""
+    },
+    {
+      "id": "historical-daqaniya-ghouta",
+      "title": "دقانية من قرى دمشق",
+      "aliases": [
+        "دقانية",
+        "دقانيه",
+        "الدقاني",
+        "Daqaniya"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
     }
   ]
 }
