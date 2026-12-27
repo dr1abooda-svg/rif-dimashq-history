@@ -10848,6 +10848,18 @@
       "coordinates": null,
       "district": "",
       "subdistrict": ""
+    },
+    {
+      "id": "historical-tell-deir-khabiyeh",
+      "title": "تلّ دير خبيّة على الأعوج",
+      "aliases": [
+        "تل دير خبية",
+        "Tell Deir Khabiyah",
+        "Dêr-Khabiyeh"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
     }
   ]
 }
