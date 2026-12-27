@@ -10739,6 +10739,20 @@
       "district": "",
       "subdistrict": "",
       "atlasRecord": "historical-tell-ramad"
+    },
+    {
+      "id": "historical-burqush-hermon",
+      "title": "برقش في جبل الشيخ",
+      "aliases": [
+        "برقش",
+        "جبل برقش",
+        "Burqush",
+        "Burkush",
+        "Буркуш"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
     }
   ]
 }
