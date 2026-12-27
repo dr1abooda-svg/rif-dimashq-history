@@ -10790,6 +10790,18 @@
       "coordinates": null,
       "district": "",
       "subdistrict": ""
+    },
+    {
+      "id": "historical-tell-salhiyeh-barada",
+      "title": "تلّ الصالحيّة على بردى",
+      "aliases": [
+        "تل الصالحية",
+        "تل فرزات",
+        "Tell Salahiyeh"
+      ],
+      "coordinates": null,
+      "district": "sy-rif-dimashq-douma",
+      "subdistrict": "sy-rif-dimashq-douma-nashabiyeh"
     }
   ]
 }
