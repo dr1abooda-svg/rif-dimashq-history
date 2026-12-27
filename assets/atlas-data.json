@@ -10802,6 +10802,52 @@
       "coordinates": null,
       "district": "sy-rif-dimashq-douma",
       "subdistrict": "sy-rif-dimashq-douma-nashabiyeh"
+    },
+    {
+      "id": "historical-tell-sakka-ghouta",
+      "title": "تلّ سكّا في الغوطة الشرقيّة",
+      "aliases": [
+        "تل سكا",
+        "Tell Sakka",
+        "Tell Saqqa"
+      ],
+      "coordinates": null,
+      "district": "sy-rif-dimashq-douma",
+      "subdistrict": "sy-rif-dimashq-douma-ghizlaniyyeh"
+    },
+    {
+      "id": "historical-tulul-el-far",
+      "title": "تلول الفار على الأعوج",
+      "aliases": [
+        "تلول الفار",
+        "تلول الفأر",
+        "Tulul el-Far"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
+    },
+    {
+      "id": "historical-tell-taouil-awaj",
+      "title": "تلّ الطويل عند تلول الفار",
+      "aliases": [
+        "تل الطويل",
+        "Tell Taouil"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
+    },
+    {
+      "id": "historical-tell-el-kharaze-awaj",
+      "title": "تلّ الخرّازة عند تلول الفار",
+      "aliases": [
+        "تل الخرازة",
+        "Tell el-Kharaze"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
     }
   ]
 }
