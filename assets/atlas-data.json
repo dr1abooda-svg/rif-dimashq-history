@@ -10860,6 +10860,17 @@
       "coordinates": null,
       "district": "",
       "subdistrict": ""
+    },
+    {
+      "id": "historical-raymaa-arna",
+      "title": "الريمعة المذكورة مع عرنة",
+      "aliases": [
+        "الريمعة",
+        "الريمعه"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
     }
   ]
 }
