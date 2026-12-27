@@ -10871,6 +10871,51 @@
       "coordinates": null,
       "district": "",
       "subdistrict": ""
+    },
+    {
+      "id": "historical-ayn-al-tut-zabadani",
+      "title": "عين التوت عند نبع بردى في مرسوم ١٩٥٦",
+      "aliases": [
+        "عين التوت",
+        "مخيّم كشاف سورية"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
+    },
+    {
+      "id": "historical-district-wadi-al-ajam",
+      "title": "قضاء وادي العجم في جداول الانتداب",
+      "aliases": [
+        "وادي العجم",
+        "قضاء وادي العجم"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
+    },
+    {
+      "id": "historical-hawsh-hammar-hayjanah-account",
+      "title": "حوش حمار في رواية الهيجانة",
+      "aliases": [
+        "حوش حمار",
+        "حوش حمّار"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
+    },
+    {
+      "id": "historical-wadi-iskafta-yabrud",
+      "title": "وادي اسكفتا قرب يبرود",
+      "aliases": [
+        "وادي اسكفتا",
+        "إسكفتا",
+        "Wadi Iskafta"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
     }
   ]
 }
