@@ -10760,8 +10760,32 @@
       "aliases": [
         "دقانية",
         "دقانيه",
+        "دقاينة",
         "الدقاني",
         "Daqaniya"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
+    },
+    {
+      "id": "historical-arzuna-ghouta",
+      "title": "أرزونا من قرى الغوطة",
+      "aliases": [
+        "أرزونا",
+        "الأرزوني",
+        "Arzuna"
+      ],
+      "coordinates": null,
+      "district": "",
+      "subdistrict": ""
+    },
+    {
+      "id": "historical-tell-dhahab-beit-nayem",
+      "title": "تلّ الذهب عند بيت نايم",
+      "aliases": [
+        "تل الذهب",
+        "تلّ الذهب بيت نايم"
       ],
       "coordinates": null,
       "district": "",
