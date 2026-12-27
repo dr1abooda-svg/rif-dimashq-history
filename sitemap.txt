@@ -30,6 +30,9 @@ https://dr1abooda-svg.github.io/rif-dimashq-history/article-harasta-exams-1895.h
 https://dr1abooda-svg.github.io/rif-dimashq-history/article-halbun-valley.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/article-rankus-settlements.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/article-harasta-qantara-distinction.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/article-mar-musa-fresco-sequence.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/article-dumayr-dedication-inscription.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/article-khan-al-arus-ibn-jubayr.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/sources.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/source-census-2004.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/document-census-2004.html
@@ -95,6 +98,14 @@ https://dr1abooda-svg.github.io/rif-dimashq-history/source-halbun-archaeology.ht
 https://dr1abooda-svg.github.io/rif-dimashq-history/document-halbun-archaeology.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/source-baedeker-halbon-1876.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/document-baedeker-halbon-1876.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/source-mar-musa-rom-frescoes.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/document-mar-musa-rom-frescoes.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/source-dumayr-inscriptions-1942.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/document-dumayr-inscriptions-1942.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/source-mar-musa-mwnf.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/document-mar-musa-mwnf.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/source-khan-al-arus-encyclopedia.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/document-khan-al-arus-encyclopedia.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/source-atlas-directory.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/document-atlas-directory.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/source-geo-aswad-harvard.html
@@ -202,6 +213,8 @@ https://dr1abooda-svg.github.io/rif-dimashq-history/question-yabrud-temple-spoli
 https://dr1abooda-svg.github.io/rif-dimashq-history/question-qalamoun-decree-enforcement.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/question-harasta-school-opening.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/question-halbun-sector-measure.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/question-mar-musa-calendar.html
+https://dr1abooda-svg.github.io/rif-dimashq-history/question-khan-al-arus-name.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/place-sy-rif-dimashq.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/place-sy-rif-dimashq-al-nabk.html
 https://dr1abooda-svg.github.io/rif-dimashq-history/place-sy-rif-dimashq-al-qutayfah.html
