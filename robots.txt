@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dr1abooda-svg.github.io/rif-dimashq-history/sitemap.xml

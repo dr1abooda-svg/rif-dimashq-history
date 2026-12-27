@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#162e2d">
+<meta name="referrer" content="strict-origin">
+<meta name="description" content="حرّر مسوّدة على جهازك، ثمّ انسخها أو اطبعها أو نزّلها.">
+<meta property="og:title" content="أعدّ مسوّدة مساهمة | أرشيف ريف دمشق">
+<meta property="og:description" content="حرّر مسوّدة على جهازك، ثمّ انسخها أو اطبعها أو نزّلها.">
+<meta property="og:url" content="https://dr1abooda-svg.github.io/rif-dimashq-history/contribute.html">
+<meta name="robots" content="noindex,follow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<link rel="canonical" href="https://dr1abooda-svg.github.io/rif-dimashq-history/contribute.html">
+<link rel="icon" type="image/jpeg" href="assets/ain-manin-sedra.jpg">
+<title>أعدّ مسوّدة مساهمة | أرشيف ريف دمشق</title>
+<link rel="stylesheet" href="assets/archive.css">
+<script src="assets/archive.js" defer></script>
+<script src="assets/materials.js" defer></script><script src="assets/draft.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="masthead">
+<div class="mast-inner">
+  <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ر</span><span>أرشيف ريف دمشق<small>دراسات وشواهد من المحافظة</small></span></a>
+  <nav aria-label="أبواب الأرشيف"><a href="articles.html">الموسوعة</a><a href="explore.html">الأطلس والزمن</a><a href="families.html">الأسر والأعلام</a><a href="library.html">الوثائق</a><a href="memory.html">ذاكرة المحافظة</a><a href="glossary.html">المعجم</a></nav>
+  <a class="nav-search" href="search.html">البحث</a>
+</div>
+</header>
+<main id="main" class="container"><header class="page-cover"><h1>أعدّ مسوّدة مساهمة</h1><p>المسوّدة على جهازك. يمكنك نسخها أو تنزيلها. لم تُرسَل إلى الأرشيف.</p></header><div class="reading-layout contribution"><section>
+  <noscript><p>يتطلب إعداد المسوّدة في المتصفح تشغيل JavaScript.</p></noscript>
+  <form id="draft-form" novalidate data-edition="1.0.0">
+    <p id="draft-context" hidden></p>
+    <label for="draft-kind">نوع المساهمة</label><select id="draft-kind" name="kind"><option>تصحيح خبر أو رابط</option><option>إضافة خبر أو مرجع</option><option>تعليق</option><option>وصف صورة</option><option>وصف وثيقة</option><option>تعديل إذن أو طلب سحب</option></select>
+    <label for="draft-title">عنوان المسوّدة</label><input id="draft-title" name="title" required maxlength="240">
+    <label for="draft-locality">المكان</label><input id="draft-locality" name="locality" maxlength="240">
+    <label for="draft-period">التاريخ أو الفترة</label><input id="draft-period" name="period" maxlength="240">
+    <div id="correction-fields" hidden><label for="draft-old">العبارة الواردة</label><textarea id="draft-old" name="old" rows="2" maxlength="4000"></textarea></div>
+    <label for="draft-body" id="draft-body-label">التصحيح المقترح وسببه</label><textarea id="draft-body" name="body" required rows="6" maxlength="16000"></textarea>
+    <label for="draft-locator">المرجع وموضع الشاهد</label><input id="draft-locator" name="locator" maxlength="1000">
+    <label for="draft-reference">رابط الشاهد إن وُجد</label><input id="draft-reference" name="reference" type="url" dir="ltr" maxlength="2000">
+    <div id="description-fields" hidden><label for="draft-place">المكان والتاريخ والحائز أو صاحب الصورة</label><input id="draft-place" name="details" maxlength="1000">
+      <label for="draft-rights">نسبة المادة وحقّ العرض</label><input id="draft-rights" name="rights" maxlength="1000"></div>
+    <label for="draft-credit">الاسم عند النسبة (اختياري)</label><input id="draft-credit" name="credit" maxlength="160">
+    <label for="draft-contact">وسيلة اتّصال (اختياريّة)</label><input id="draft-contact" name="contact" maxlength="240">
+    <fieldset><legend>أوجه الإذن التي تقترحها</legend>
+      <label class="check"><input type="checkbox" name="permission" value="المراجعة الخاصّة"> المراجعة الخاصّة</label><label class="check"><input type="checkbox" name="permission" value="حفظ الأصل"> حفظ الأصل</label><label class="check"><input type="checkbox" name="permission" value="عرض ما أملك حقّ نشره"> عرض ما أملك حقّ نشره</label><label class="check"><input type="checkbox" name="permission" value="ذكر الاسم"> ذكر الاسم</label>
+    </fieldset>
+    <div class="actions"><button type="button" id="draft-render" class="primary">أعدّ المسوّدة</button><button type="button" id="draft-clear">امحُ المسوّدة</button></div>
+  </form>
+  <section id="draft-result" hidden><h2>نصّ المسوّدة</h2><label for="draft-text">راجع النصّ وعدّله</label>
+    <textarea id="draft-text" rows="10"></textarea>
+    <div class="actions"><button type="button" id="draft-copy">انسخ</button><button type="button" id="draft-download">نزّل النص</button><button type="button" data-print>اطبع</button></div>
+  </section></section>
+  <aside class="reading-aside"><h2>الحفظ والمحو</h2><p>نزّل المسوّدة إلى ملفّك إذا رغبت في الاحتفاظ بها. يمحو الزرّ النصّ المعروض. تبقى النسخ الموجودة في ملفّك أو حافظة الجهاز تحت تصرّفك.</p><p>يمكن صياغة طلب مستقلّ لسحب مادة سبق تسليمها من طريق آخر.</p></aside></div></main>
+<footer class="footer"><div class="container">
+  <p class="footer-brand">أرشيف ريف دمشق</p>
+  <nav aria-label="روابط الأرشيف"><a href="sources.html">دليل المصادر</a><a href="questions.html">قيد التحقيق</a><a href="program.html">برنامج الدراسات</a><a href="releases.html">الإصدارات</a><a href="method.html">المنهج والحقوق</a><a href="contribute.html">أعدّ مسوّدة مساهمة</a><a href="saved.html">محفوظاتي</a></nav>
+  <p>الإصدار <bdi>1.0.0</bdi></p>
+</div></footer>
+<div id="notice" class="notice" aria-live="polite" hidden></div>
+</body>
+</html>
